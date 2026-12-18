@@ -1,0 +1,71 @@
+site_name: ANDES | Onboarding
+site_url: https://andes.github.io/andes-onboarding/
+site_description: Portal de incorporación y capacitación técnica del equipo de desarrollo de ANDES.
+repo_url: https://github.com/andes/andes-onboarding
+repo_name: andes/andes-onboarding
+edit_uri: edit/main/docs/
+theme:
+  name: material
+  language: es
+  font: false
+  palette:
+    - scheme: default
+      primary: blue
+      accent: cyan
+      toggle:
+        icon: material/brightness-7
+        name: Cambiar a modo oscuro
+    - scheme: slate
+      primary: blue
+      accent: cyan
+      toggle:
+        icon: material/brightness-4
+        name: Cambiar a modo claro
+  features:
+    - navigation.indexes
+    - navigation.footer
+    - content.code.copy
+plugins:
+  - search
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - pymdownx.details
+  - pymdownx.highlight
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+nav:
+  - Inicio: index.md
+  - 'Etapa 1 · Fundamentos':
+      - Introducción: 01-fundamentos/index.md
+  - 'Etapa 2 · Angular':
+      - Introducción: 02-angular/index.md
+      - Preparación del entorno: 02-angular/preparacion-entorno.md
+      - Tour of Heroes: 02-angular/tour-of-heroes.md
+      - Entrega: 02-angular/entrega.md
+  - 'Etapa 3 · Backend':
+      - Introducción: 03-backend/index.md
+      - Node.js: 03-backend/node.md
+      - Express: 03-backend/express.md
+      - MongoDB: 03-backend/mongodb.md
+      - Mongoose: 03-backend/mongoose.md
+      - Integración con Angular: 03-backend/integracion-angular.md
+      - Entrega: 03-backend/entrega.md
+  - 'Etapa 4 · Proyecto integrador':
+      - Introducción: 04-proyecto-integrador/index.md
+  - 'Etapa 5 · Introducción a ANDES':
+      - Introducción: 05-introduccion-andes/index.md
+  - 'Etapa 6 · Primeras tareas':
+      - Introducción: 06-primeras-tareas/index.md
+  - Recursos:
+      - Versiones de referencia: recursos/versiones.md
