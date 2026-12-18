@@ -14,7 +14,7 @@ Este portal acompaña la incorporación al desarrollo de ANDES. Está pensado pa
 
     ---
 
-    Consultá JavaScript, TypeScript, Git y herramientas de desarrollo cuando lo necesites.
+    Consultá TypeScript, Git y herramientas de desarrollo cuando lo necesites.
 
     [Explorar fundamentos](01-fundamentos/index.md)
 

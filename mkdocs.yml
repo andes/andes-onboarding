@@ -48,6 +48,11 @@ nav:
   - Inicio: index.md
   - 'Etapa 1 · Fundamentos':
       - Introducción: 01-fundamentos/index.md
+      - TypeScript y manipulación de datos: 01-fundamentos/typescript.md
+      - Programación asíncrona: 01-fundamentos/programacion-asincrona.md
+      - Módulos: 01-fundamentos/modulos.md
+      - Git: 01-fundamentos/git.md
+      - Herramientas de desarrollo: 01-fundamentos/herramientas.md
   - 'Etapa 2 · Angular':
       - Introducción: 02-angular/index.md
       - Preparación del entorno: 02-angular/preparacion-entorno.md
