@@ -1,6 +1,8 @@
 # Tour of Heroes
 
-Se utilizará [Tour of Heroes](https://soka.gitlab.io/angular/intro/tour-of-heroes/tour-of-heroes/) como excepción al criterio de instrucciones propias. Antes de comenzar, consultar [Preparación del entorno](preparacion-entorno.md).
+Se utilizará [Tour of Heroes](https://soka.gitlab.io/angular/intro/tour-of-heroes/tour-of-heroes/){: target="_blank" rel="noopener noreferrer" } como excepción al criterio de instrucciones propias. Antes de comenzar, consultar [Preparación del entorno](preparacion-entorno.md).
+
+Una vez completado el tutorial, continuá con [Plex: adaptación de Tour of Heroes](plex/index.md) sobre el mismo proyecto.
 
 ## Pendiente
 

@@ -52,6 +52,11 @@ nav:
       - Introducción: 02-angular/index.md
       - Preparación del entorno: 02-angular/preparacion-entorno.md
       - Tour of Heroes: 02-angular/tour-of-heroes.md
+      - 'Plex: adaptación de Tour of Heroes':
+          - Introducción: 02-angular/plex/index.md
+          - Instalación y configuración: 02-angular/plex/instalacion.md
+          - Componentes de consulta: 02-angular/plex/componentes.md
+          - Actividad práctica: 02-angular/plex/adaptacion-tour-of-heroes.md
       - Entrega: 02-angular/entrega.md
   - 'Etapa 3 · Backend':
       - Introducción: 03-backend/index.md
