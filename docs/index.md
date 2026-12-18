@@ -22,7 +22,7 @@ Este portal acompaña la incorporación al desarrollo de ANDES. Está pensado pa
 
     ---
 
-    Prepará el entorno y realizá el tutorial Tour of Heroes.
+    Prepará el entorno, completá Tour of Heroes y adaptá esa aplicación con Plex.
 
     [Comenzar con Angular](02-angular/index.md)
 
