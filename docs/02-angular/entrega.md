@@ -1,0 +1,9 @@
+# Entrega de Angular
+
+La entrega permitirá revisar los objetivos alcanzados en Tour of Heroes.
+
+## Pendiente
+
+- Evidencias solicitadas.
+- Criterios de revisión.
+- Forma de compartir el trabajo.
