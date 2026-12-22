@@ -71,12 +71,11 @@ nav:
       - Entrega: 02-angular/entrega.md
   - 'Etapa 3 · Backend':
       - Introducción: 03-backend/index.md
-      - Node.js: 03-backend/node.md
-      - Express: 03-backend/express.md
-      - MongoDB: 03-backend/mongodb.md
-      - Mongoose: 03-backend/mongoose.md
-      - Integración con Angular: 03-backend/integracion-angular.md
-      - Entrega: 03-backend/entrega.md
+      - Preparación del entorno: 03-backend/entorno.md
+      - Node.js y Express: 03-backend/node-express.md
+      - API REST: 03-backend/api-rest.md
+      - MongoDB y Mongoose: 03-backend/mongodb-mongoose.md
+      - Tour of Heroes full stack: 03-backend/tour-of-heroes-full-stack.md
   - 'Etapa 4 · Proyecto integrador':
       - Introducción: 04-proyecto-integrador/index.md
   - 'Etapa 5 · Introducción a ANDES':
