@@ -8,7 +8,7 @@ Este portal acompaña la incorporación al desarrollo de ANDES. Está pensado pa
 
 ## Etapas de capacitación
 
-<div class="grid cards" markdown>
+<div class="grid cards home-cards" markdown>
 
 -   :material-book-open-page-variant:{ .lg .middle } **Etapa 1 · Fundamentos**
 
