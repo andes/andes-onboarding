@@ -1,11 +1,11 @@
 # Etapa 1 · Fundamentos
 
-Material de consulta para reforzar los conceptos necesarios durante la capacitación. Se puede volver a esta etapa en cualquier momento; no es una instancia obligatoria antes de Angular.
+Esta etapa está dirigida a desarrolladores junior que ya conocen los fundamentos de programación y necesitan familiarizarse con el stack tecnológico de ANDES. Reúne material de consulta para una nivelación técnica orientada al entorno de desarrollo, sin comenzar desde cero. Podés consultar sus capítulos en el orden que necesites; no es un requisito obligatorio antes de comenzar [Angular](../02-angular/index.md).
 
-## Capítulos pendientes
+## Capítulos
 
-- JavaScript y TypeScript.
-- Git y trabajo colaborativo.
-- Herramientas de desarrollo.
-
-Cada tema tendrá un capítulo independiente cuando se redacten las instrucciones.
+- [TypeScript y manipulación de datos](typescript.md)
+- [Programación asíncrona](programacion-asincrona.md)
+- [Módulos](modulos.md)
+- [Git](git.md)
+- [Herramientas de desarrollo](herramientas.md)
